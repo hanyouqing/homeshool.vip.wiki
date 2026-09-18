@@ -4,3 +4,5 @@
 - [ ] App
 - [ ] Network 
 - [ ] LLM / Agent / 
+- [ ] GPU / CUDA / 
+- [ ] Kubernetes / Operator
