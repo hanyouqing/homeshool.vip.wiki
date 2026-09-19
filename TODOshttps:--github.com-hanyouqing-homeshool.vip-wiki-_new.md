@@ -1,8 +1,16 @@
+- Demo (Site/CICD/Features)
+  - Auth
+  - API
+  - Cli
+- Network 
+  - Server (+ Backup)
+  - Client
+- Global Pay Card
+- Claw Workflow
 - [ ] VSCode Extension
 - [ ] Chrome Extension
 - [ ] Mini Program
 - [ ] App
-- [ ] Network 
 - [ ] LLM / Agent / 
 - [ ] GPU / CUDA / 
 - [ ] Kubernetes / Operator
