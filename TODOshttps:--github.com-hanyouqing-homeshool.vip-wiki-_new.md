@@ -7,6 +7,7 @@
   - Client
 - Global Pay Card
 - Claw Workflow
+- AIGC Workflow
 - [ ] VSCode Extension
 - [ ] Chrome Extension
 - [ ] Mini Program
