@@ -5,14 +5,19 @@
 - Network 
   - Server (+ Backup)
   - Client
-- Global Pay Card
-- Claw Workflow
-- AIGC Workflow
-- Notebook
-- [ ] VSCode Extension
-- [ ] Chrome Extension
-- [ ] Mini Program
-- [ ] App
-- [ ] LLM / Agent / 
-- [ ] GPU / CUDA / 
-- [ ] Kubernetes / Operator
+- AI
+  - Global Pay Card
+  - Claw Workflow
+  - AIGC Workflow
+  - Notebook
+- Output / Try
+  - [ ] VSCode Extension
+  - [ ] Chrome Extension
+  - [ ] Mini Program
+  - [ ] App
+  - [ ] LLM / Agent / 
+  - [ ] GPU / CUDA / 
+  - [ ] Kubernetes / Operator
+- Core Domain
+  - Security
+  - Infra
