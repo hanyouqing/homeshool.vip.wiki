@@ -1,16 +1,34 @@
-- Demo (Site/CICD/Features)
-  - Auth
-  - API
-  - Cli
-- Network 
-  - Server (+ Backup)
-  - Client
+## Direction
+- Education
+- AI
+- Infra
+- Security
+- Encryption
+
+
+## Information
+### Network
+ - Server (+ Backup)
+ - Client
+
+
+### Language
+
+## WrokFlow / Automation
 - AI
   - Global Pay Card
   - Claw Workflow
   - AIGC Workflow
   - Notebook
-- Output / Try
+
+
+## Project (Site/CICD/Features)
+  - Auth
+  - API
+  - Cli
+
+
+## Output / Try
   - [ ] VSCode Extension
   - [ ] Chrome Extension
   - [ ] Mini Program
@@ -18,6 +36,5 @@
   - [ ] LLM / Agent / 
   - [ ] GPU / CUDA / 
   - [ ] Kubernetes / Operator
-- Core Domain
-  - Security
-  - Infra
+
+
